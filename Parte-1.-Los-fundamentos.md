@@ -7,7 +7,7 @@ Veremos qué es el **efecto electroforético** y cómo se aprovecha en este tipo
 
 Finalmente, repasaremos las principales características y especificaciones técnicas. Al terminar, tendrás una base sólida que te permitirá comprender en profundidad cómo funcionan las EPD.
 
-## Chapters
+## Capítulos
 
 * [[01 – La magia de las EPD]]
 * [[02 – Color E-Paper (BWRY)]]
