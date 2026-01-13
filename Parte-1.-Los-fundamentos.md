@@ -1,4 +1,4 @@
-<img width="1391" height="927" alt="Part1" src="https://github.com/user-attachments/assets/5c3164ff-aece-485d-9ba7-c364dc20e340" />
+<img width=100% alt="Part1" src="https://github.com/user-attachments/assets/5c3164ff-aece-485d-9ba7-c364dc20e340" />
 
 En esta primera parte voy a explicarte el principio de funcionamiento de las pantallas EPD, tanto monocromáticas como aquellas que incorporan escalas de grises y color.
 
