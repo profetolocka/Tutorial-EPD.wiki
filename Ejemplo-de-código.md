@@ -1,6 +1,7 @@
 Este es el codigo del reloj
 
-`/*
+`
+/*
  * Author: Ernesto Tolocka (Profe Tolocka)
  * Date: 2026-1-10
  * Description: Internet-synchronized clock using the NTP protocol
