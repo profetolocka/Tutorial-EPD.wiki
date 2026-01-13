@@ -104,6 +104,7 @@ void loop() {
     Serial.println("Failed to obtain time");
     return;
   }
-}```
+}
+```
 
 Listo el codigo
