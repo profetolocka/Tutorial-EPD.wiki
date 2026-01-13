@@ -1,4 +1,4 @@
-Este es el codigo del reloj
+<span style="color:blue">Este es el codigo del reloj</span>
 
 ```cpp
 /*
