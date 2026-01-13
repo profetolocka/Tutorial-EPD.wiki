@@ -1,1 +1,1 @@
-_Dominando las pantallas de papel electrónico_  📌 Issues and corrections: [Issues](https://github.com/profetolocka/epaper/issues)
+_Dominando las pantallas de papel electrónico_  📌 Issues and corrections: [Issues](https://github.com/profetolocka/Tutorial-EPD/issues)
