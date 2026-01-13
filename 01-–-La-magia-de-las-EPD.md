@@ -8,3 +8,5 @@ Otro dato asombroso: utilicé esta pantalla hace un año y desde entonces ha per
 
 Ninguna otra tecnología de visualización puede lograr semejante hazaña. Es precisamente esta asombrosa capacidad de mantener una imagen sin consumir energía lo que confiere al papel electrónico ese toque verdaderamente mágico y único.
 
+
+← Volver a [[Part I – Fundamentals]]
