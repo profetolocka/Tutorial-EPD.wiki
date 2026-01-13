@@ -6,3 +6,13 @@ En esta primera parte voy a explicarte el principio de funcionamiento de las pan
 Veremos qué es el **efecto electroforético** y cómo se aprovecha en este tipo de pantallas. También analizaremos la anatomía de una EPD y sus distintos componentes, sus ventajas y desventajas, y nos detendremos especialmente en el proceso de refresco —un aspecto clave de esta tecnología—, sus distintas formas y sus implicancias. 
 
 Finalmente, repasaremos las principales características y especificaciones técnicas. Al terminar, tendrás una base sólida que te permitirá comprender en profundidad cómo funcionan las EPD.
+
+## Chapters
+
+* [[01 – How E-Paper Works]]
+* [[02 – Color E-Paper (BWRY)]]
+* [[03 – Waveforms and LUTs]]
+* [[04 – Pixel Buffers]]
+* [[05 – Why Seeed_GFX Fails with 4-Color]]
+
+
