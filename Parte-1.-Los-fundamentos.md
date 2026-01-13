@@ -9,7 +9,7 @@ Finalmente, repasaremos las principales características y especificaciones téc
 
 ## Chapters
 
-* [[01 – How E-Paper Works]]
+* [[01 – La magia de las EPD]]
 * [[02 – Color E-Paper (BWRY)]]
 * [[03 – Waveforms and LUTs]]
 * [[04 – Pixel Buffers]]
