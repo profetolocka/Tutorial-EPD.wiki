@@ -1,6 +1,6 @@
 Este es el codigo del reloj
 
-`
+```cpp
 /*
  * Author: Ernesto Tolocka (Profe Tolocka)
  * Date: 2026-1-10
@@ -104,6 +104,6 @@ void loop() {
     Serial.println("Failed to obtain time");
     return;
   }
-}`
+}```
 
 Listo el codigo
