@@ -10,7 +10,7 @@ Finalmente, repasaremos las principales características y especificaciones téc
 ## Capítulos
 
 * [[01 – La magia de las EPD]]
-* [[02 – Color E-Paper (BWRY)]]
+* [[02 ‐ Características y aplicaciones]]
 * [[03 – Waveforms and LUTs]]
 * [[04 – Pixel Buffers]]
 * [[05 – Why Seeed_GFX Fails with 4-Color]]
