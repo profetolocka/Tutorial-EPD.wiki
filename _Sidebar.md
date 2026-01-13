@@ -5,7 +5,7 @@
 ### Parte 1. Los fundamentos
 * [[Parte 1. Los fundamentos]]
 * [[01 – How E-Paper Works]]
-* [[02 – Color E-Paper (BWRY)]]
+* [[02 ‐ Características y aplicaciones]]
 * [[03 – Waveforms and LUTs]]
 * [[04 – Pixel Buffers]]
 * [[05 – Why Seeed_GFX Fails]]
