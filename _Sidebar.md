@@ -4,7 +4,7 @@
 
 ### Parte 1. Los fundamentos
 * [[Parte 1. Los fundamentos]]
-* [[[01 – La magia de las EPD]]]
+* [[01 – La magia de las EPD]]
 * [[02 ‐ Características y aplicaciones]]
 * [[03 – Waveforms and LUTs]]
 * [[04 – Pixel Buffers]]
