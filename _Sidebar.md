@@ -1,4 +1,4 @@
-### E-Paper Tutorial
+### Dominando las pantallas de papel electrónico
 
 * [[Home]]
 
